@@ -23,14 +23,9 @@
 - **[ADBuddy](https://github.com/monsef64/ADBuddy)**  
   A desktop GUI for Android file transfers and APK installation using ADB.
 
-### Most-used languages
+### GitHub stats
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=monsef64&layout=donut&langs_count=8&theme=github_dark"
-    alt="Most-used languages across my public GitHub repositories"
-  />
-</p>
+[![GitHub stats and top languages](https://gitshine.com/card/monsef64)](https://gitshine.com/stats/monsef64)
 
 ---
 
