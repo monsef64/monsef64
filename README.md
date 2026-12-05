@@ -7,6 +7,7 @@
 ---
 
 ### About me
+
 - 🎮 Interested in game development and compatibility projects
 - ⚙️ Building tools and software across desktop and Android
 - 🛠️ Working with C++, game engines, and Android development
@@ -22,12 +23,12 @@
 - **[ADBuddy](https://github.com/monsef64/ADBuddy)**  
   A desktop GUI for Android file transfers and APK installation using ADB.
 
-### Languages across my repositories
+### Most-used languages
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=monsef64&layout=compact&langs_count=10&theme=github_dark"
-    alt="Most-used languages across Monsef's public repositories"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=monsef64&layout=donut&langs_count=8&theme=github_dark"
+    alt="Most-used languages across my public GitHub repositories"
   />
 </p>
 
