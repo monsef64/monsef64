@@ -1,16 +1,38 @@
-## Hi there 👋
+<h1 align="center">Hey, I'm Monsef 👋</h1>
 
-<!--
-**monsef64/monsef64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Exploring game engines, classic games, and software for older devices.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+- 🎮 Interested in game development and compatibility projects
+- ⚙️ Building tools and software across desktop and Android
+- 🛠️ Working with C++, game engines, and Android development
+
+### Featured projects
+
+- **[LegacyEngine](https://github.com/monsef64/LegacyEngine)**  
+  A C++17 3D editor and game engine built with SDL3, OpenGL, Dear ImGui, Jolt, and miniaudio.
+
+- **[Clankcord](https://github.com/monsef64/Clankcord)**  
+  A Discord client for legacy Android devices.
+
+- **[ADBuddy](https://github.com/monsef64/ADBuddy)**  
+  A desktop GUI for Android file transfers and APK installation using ADB.
+
+### Languages across my repositories
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=monsef64&layout=compact&langs_count=10&theme=github_dark"
+    alt="Most-used languages across Monsef's public repositories"
+  />
+</p>
+
+---
+
+<p align="center">
+  <i>Keeping old tech useful and classic games alive.</i>
+</p>
